@@ -9,27 +9,30 @@
     <div>
         <h1 id="timer"></h1>
         <button onclick="startfunction()">start</button>
-        <button onclick="pausefunction()">stop it</button>
+        <button onclick="stop()">stop </button>
         <button onclick="count=0;">restart</button>
         <button onclick="refunction()">reset</button>        
     </div>
     <script>
         let count=0;
+        let time;
         let output=document.getElementById("timer");
           output.innerHTML=count;
           console.log(output);
     
-function startfunction(){
+ function startfunction(){
     
-  setInterval(()=>{
+  time = setInterval(()=>{
      count++;
     output.innerHTML=count;
    
  },1000)
 };
-function pausefunction(){
-    clearInterval(startfunction)
-};
+function stop(){
+    clearInterval(time);
+}
+
+
     
 
 
