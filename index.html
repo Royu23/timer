@@ -4,14 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="timer.css">
 </head>
 <body>
-    <div>
+    <div id="time">
         <h1 id="timer"></h1>
-        <button onclick="startfunction()">start</button>
-        <button onclick="stop()">stop </button>
+        <button  id="start"onclick="startfunction()">start</button>
+        <button id="stop" onclick="stop()">stop </button>
         
-        <button onclick="reset()">reset</button>        
+        <button id="reset" onclick="reset()">reset</button>        
     </div>
     <script>
         let count=0;
@@ -40,12 +41,7 @@ function reset(){
    count=0;
    output.innerHTML=count;
 }
-
-
-    
-
-
-    </script>
+</script>
     
 </body>
 </html>

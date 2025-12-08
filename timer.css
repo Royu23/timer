@@ -1,0 +1,28 @@
+body{
+    background-color: blue;
+}
+#time{
+    
+    position: fixed;
+    top: 40%;
+    left: 40%;
+}
+#start{
+    font-size: 40px;
+    color:aqua;
+    background-color: coral;
+}
+#stop{
+    font-size: 40px;
+    color: brown;
+    background-color: white;
+}
+#reset{
+    font-size: 40px;
+    color: blueviolet;
+    background-color: cyan;
+}
+#timer{
+    margin-left: 40%;
+    color: white;
+}
