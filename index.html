@@ -10,17 +10,20 @@
         <h1 id="timer"></h1>
         <button onclick="startfunction()">start</button>
         <button onclick="stop()">stop </button>
-        <button onclick="count=0;">restart</button>
-        <button onclick="refunction()">reset</button>        
+        
+        <button onclick="reset()">reset</button>        
     </div>
     <script>
         let count=0;
-        let time;
+        let time=null;
         let output=document.getElementById("timer");
           output.innerHTML=count;
           console.log(output);
     
  function startfunction(){
+    if(time!==null){
+        return;
+    }
     
   time = setInterval(()=>{
      count++;
@@ -30,6 +33,12 @@
 };
 function stop(){
     clearInterval(time);
+    time=null;
+}
+function reset(){
+   clearInterval(time);
+   count=0;
+   output.innerHTML=count;
 }
 
 
