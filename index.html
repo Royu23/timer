@@ -7,16 +7,32 @@
 </head>
 <body>
     <div>
-        <h1 class="timer">00</h1>
-        <button onclick=" mytimer=setInterval(myfunction,100)">Try it</button>
-        <button onclick="clearInterval(mytimer)">stop it</button>
+        <h1 id="timer"></h1>
+        <button onclick="startfunction()">start</button>
+        <button onclick="pausefunction()">stop it</button>
+        <button onclick="count=0;">restart</button>
+        <button onclick="refunction()">reset</button>        
     </div>
     <script>
-        let count =0;
-function myfunction(){
-  count++;
-    document.getElementsByClassName("timer")[0].innerHTML=count;
-}
+        let count=0;
+        let output=document.getElementById("timer");
+          output.innerHTML=count;
+          console.log(output);
+    
+function startfunction(){
+    
+  setInterval(()=>{
+     count++;
+    output.innerHTML=count;
+   
+ },1000)
+};
+function pausefunction(){
+    clearInterval(startfunction)
+};
+    
+
+
     </script>
     
 </body>
